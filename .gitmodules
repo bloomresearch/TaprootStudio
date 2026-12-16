@@ -3,4 +3,4 @@
 	url = https://github.com/bloomresearch/geminodestudio.git
 [submodule "packages/reaction-studio"]
 	path = packages/reaction-studio
-	url = git@github.com:bloomresearch/ReactionStudio.git
+	url = https://github.com/bloomresearch/ReactionStudio.git
